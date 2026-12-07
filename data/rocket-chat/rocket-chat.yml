@@ -1,0 +1,11 @@
+name: "Rocket.Chat"
+description: "Team communication platform with channels, omnichannel customer chat and federation through Matrix."
+source_url: "https://rocket.chat/"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "chat"
+icon_url: "https://icons.duckduckgo.com/ip3/rocket.chat.ico"
+markdown: "## Details\n\n- Alternative to: Slack\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rocket.chat/>\n- Repository: <https://github.com/RocketChat/Rocket.Chat>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

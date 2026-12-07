@@ -1,0 +1,11 @@
+name: "Lowdefy"
+description: "Config-driven framework where web apps, dashboards and admin tools are defined in YAML."
+source_url: "https://lowdefy.com"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "internal-tools"
+icon_url: "https://icons.duckduckgo.com/ip3/lowdefy.com.ico"
+markdown: "## Details\n\n- Alternative to: Retool\n- Language: JavaScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lowdefy.com>\n- Repository: <https://github.com/lowdefy/lowdefy>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

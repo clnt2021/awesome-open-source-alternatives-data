@@ -1,0 +1,11 @@
+name: "Outline"
+description: "Team knowledge base with nested documents, real-time editing, search and many integrations."
+source_url: "https://www.getoutline.com"
+category: "Productivity & Office"
+tags:
+  - "source-available"
+  - "self-hosted"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getoutline.com.ico"
+markdown: "## Details\n\n- Alternative to: Notion, Confluence\n- Language: TypeScript\n\n## Links\n\n- Website: <https://www.getoutline.com>\n- Repository: <https://github.com/outline/outline>\n\nLicense: BUSL-1.1.\n"
+updated_at: "2026-12-07 17:27"

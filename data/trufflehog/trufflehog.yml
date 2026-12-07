@@ -1,0 +1,10 @@
+name: "TruffleHog"
+description: "Finds leaked credentials across repositories and other sources and checks whether they are still valid."
+source_url: "https://trufflesecurity.com"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/trufflesecurity.com.ico"
+markdown: "## Details\n\n- Alternative to: GitGuardian\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://trufflesecurity.com>\n- Repository: <https://github.com/trufflesecurity/trufflehog>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

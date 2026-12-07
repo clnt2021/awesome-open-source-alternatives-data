@@ -1,0 +1,11 @@
+name: "TinaCMS"
+description: "Git-backed headless CMS that offers visual editing of content stored as Markdown or JSON in a repository."
+source_url: "https://tina.io"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "headless-cms"
+icon_url: "https://icons.duckduckgo.com/ip3/tina.io.ico"
+markdown: "## Details\n\n- Alternative to: Contentful\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tina.io>\n- Repository: <https://github.com/tinacms/tinacms>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

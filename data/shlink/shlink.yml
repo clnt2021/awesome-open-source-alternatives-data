@@ -1,0 +1,10 @@
+name: "Shlink"
+description: "Link shortener with visit tracking, custom slugs and a REST API."
+source_url: "https://getshlink.org/"
+category: "Marketing & Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/getshlink.org.ico"
+markdown: "## Details\n\n- Alternative to: Bitly\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getshlink.org/>\n- Repository: <https://github.com/shlinkio/shlink>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

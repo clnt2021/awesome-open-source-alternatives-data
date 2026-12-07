@@ -1,0 +1,11 @@
+name: "Ollama"
+description: "Runs large language models locally with a simple command line and a local API."
+source_url: "https://ollama.com"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/ollama.com.ico"
+markdown: "## Details\n\n- Alternative to: OpenAI API\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ollama.com>\n- Repository: <https://github.com/ollama/ollama>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

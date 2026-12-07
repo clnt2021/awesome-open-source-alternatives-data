@@ -1,0 +1,10 @@
+name: "Airbyte"
+description: "Data integration platform with a large connector catalog that moves data from apps and databases into warehouses."
+source_url: "https://airbyte.com"
+category: "Data & Databases"
+tags:
+  - "source-available"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/airbyte.com.ico"
+markdown: "## Details\n\n- Alternative to: Fivetran\n- Language: Python\n\n## Links\n\n- Website: <https://airbyte.com>\n- Repository: <https://github.com/airbytehq/airbyte>\n\nLicense: Elastic-2.0.\n"
+updated_at: "2026-12-07 17:27"

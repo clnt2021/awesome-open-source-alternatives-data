@@ -1,0 +1,10 @@
+name: "Cerbos"
+description: "Policy-based authorization service where access rules are written as YAML and checked through an API at request time."
+source_url: "https://www.cerbos.dev/"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cerbos.dev.ico"
+markdown: "## Details\n\n- Alternative to: Okta, Auth0\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.cerbos.dev/>\n- Repository: <https://github.com/cerbos/cerbos>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

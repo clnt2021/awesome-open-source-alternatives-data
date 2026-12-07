@@ -1,0 +1,11 @@
+name: "Langfuse"
+description: "Observability and prompt management for LLM applications with tracing, evaluations and datasets."
+source_url: "https://langfuse.com"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/langfuse.com.ico"
+markdown: "## Details\n\n- Alternative to: LangSmith\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://langfuse.com>\n- Repository: <https://github.com/langfuse/langfuse>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

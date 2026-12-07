@@ -1,0 +1,10 @@
+name: "Kanboard"
+description: "Minimalist kanban project management tool with automation rules, subtasks and plugins."
+source_url: "https://kanboard.org"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/kanboard.org.ico"
+markdown: "## Details\n\n- Alternative to: Trello\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://kanboard.org>\n- Repository: <https://github.com/kanboard/kanboard>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

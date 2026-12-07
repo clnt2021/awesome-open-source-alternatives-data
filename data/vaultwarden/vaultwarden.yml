@@ -1,0 +1,11 @@
+name: "Vaultwarden"
+description: "Lightweight Rust server compatible with Bitwarden clients, suited to personal self-hosting."
+source_url: "https://github.com/dani-garcia/vaultwarden"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "passwords"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Alternative to: 1Password, Bitwarden\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/dani-garcia/vaultwarden>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

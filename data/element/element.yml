@@ -1,0 +1,11 @@
+name: "Element"
+description: "Web client for the Matrix network offering encrypted chat, rooms, voice and video."
+source_url: "https://element.io"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "chat"
+icon_url: "https://icons.duckduckgo.com/ip3/element.io.ico"
+markdown: "## Details\n\n- Alternative to: Slack\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://element.io>\n- Repository: <https://github.com/element-hq/element-web>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

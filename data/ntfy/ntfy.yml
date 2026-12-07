@@ -1,0 +1,10 @@
+name: "ntfy"
+description: "Push notification service that sends messages to phones and desktops through simple HTTP requests."
+source_url: "https://ntfy.sh"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/ntfy.sh.ico"
+markdown: "## Details\n\n- Alternative to: Pushover\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ntfy.sh>\n- Repository: <https://github.com/binwiederhier/ntfy>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

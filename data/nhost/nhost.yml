@@ -1,0 +1,11 @@
+name: "Nhost"
+description: "Backend built on Postgres, Hasura GraphQL, authentication and file storage, with serverless functions."
+source_url: "https://nhost.io"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "backend"
+icon_url: "https://icons.duckduckgo.com/ip3/nhost.io.ico"
+markdown: "## Details\n\n- Alternative to: Firebase\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nhost.io>\n- Repository: <https://github.com/nhost/nhost>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

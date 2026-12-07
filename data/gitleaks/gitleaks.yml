@@ -1,0 +1,10 @@
+name: "Gitleaks"
+description: "Scans repositories and commit history for leaked passwords, tokens and keys."
+source_url: "https://gitleaks.io"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/gitleaks.io.ico"
+markdown: "## Details\n\n- Alternative to: GitGuardian\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gitleaks.io>\n- Repository: <https://github.com/gitleaks/gitleaks>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

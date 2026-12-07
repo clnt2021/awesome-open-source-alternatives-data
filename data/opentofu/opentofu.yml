@@ -1,0 +1,10 @@
+name: "OpenTofu"
+description: "Community fork of Terraform for declaring and provisioning infrastructure, under the Linux Foundation."
+source_url: "https://opentofu.org"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/opentofu.org.ico"
+markdown: "## Details\n\n- Alternative to: Terraform\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://opentofu.org>\n- Repository: <https://github.com/opentofu/opentofu>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

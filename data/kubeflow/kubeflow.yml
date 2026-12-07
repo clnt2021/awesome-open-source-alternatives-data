@@ -1,0 +1,12 @@
+name: "Kubeflow"
+description: "Kubernetes toolkit for running machine learning workflows, notebooks and model serving."
+source_url: "https://www.kubeflow.org/"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "mlops"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kubeflow.org.ico"
+markdown: "## Details\n\n- Alternative to: Amazon SageMaker, Google Vertex AI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.kubeflow.org/>\n- Repository: <https://github.com/kubeflow/kubeflow>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

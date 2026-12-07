@@ -1,0 +1,11 @@
+name: "Qdrant"
+description: "Vector database written in Rust that stores embeddings with payloads and supports filtered similarity search."
+source_url: "https://qdrant.tech"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "vector-db"
+icon_url: "https://icons.duckduckgo.com/ip3/qdrant.tech.ico"
+markdown: "## Details\n\n- Alternative to: Pinecone\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://qdrant.tech>\n- Repository: <https://github.com/qdrant/qdrant>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

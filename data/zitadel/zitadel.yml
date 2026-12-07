@@ -1,0 +1,11 @@
+name: "Zitadel"
+description: "Identity infrastructure with multi-tenancy, OIDC, SAML, passkeys and an event-sourced audit trail."
+source_url: "https://zitadel.com"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "sso"
+icon_url: "https://icons.duckduckgo.com/ip3/zitadel.com.ico"
+markdown: "## Details\n\n- Alternative to: Okta, Auth0\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://zitadel.com>\n- Repository: <https://github.com/zitadel/zitadel>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

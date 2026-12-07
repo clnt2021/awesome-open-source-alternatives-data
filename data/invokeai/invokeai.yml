@@ -1,0 +1,10 @@
+name: "InvokeAI"
+description: "Creative engine and web UI for generating images with Stable Diffusion models."
+source_url: "https://invoke.ai"
+category: "Design & Media"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/invoke.ai.ico"
+markdown: "## Details\n\n- Alternative to: Midjourney\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://invoke.ai>\n- Repository: <https://github.com/invoke-ai/InvokeAI>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

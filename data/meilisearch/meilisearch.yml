@@ -1,0 +1,11 @@
+name: "Meilisearch"
+description: "Search engine that returns typo-tolerant results as the user types, with a simple REST API."
+source_url: "https://www.meilisearch.com"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/www.meilisearch.com.ico"
+markdown: "## Details\n\n- Alternative to: Algolia\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.meilisearch.com>\n- Repository: <https://github.com/meilisearch/meilisearch>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

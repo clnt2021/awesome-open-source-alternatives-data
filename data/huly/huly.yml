@@ -1,0 +1,11 @@
+name: "Huly"
+description: "All-in-one platform combining issue tracking, chat, documents and team planning."
+source_url: "https://huly.io"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/huly.io.ico"
+markdown: "## Details\n\n- Alternative to: Linear, Jira, Slack, Notion\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huly.io>\n- Repository: <https://github.com/hcengineering/platform>\n\nLicense: EPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

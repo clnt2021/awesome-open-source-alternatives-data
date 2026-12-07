@@ -1,0 +1,10 @@
+name: "ONLYOFFICE Docs"
+description: "Online editors for text documents, spreadsheets and presentations with real-time co-editing and Microsoft format support."
+source_url: "https://www.onlyoffice.com/"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.onlyoffice.com.ico"
+markdown: "## Details\n\n- Alternative to: Microsoft Office, Google Docs\n- Language: Shell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.onlyoffice.com/>\n- Repository: <https://github.com/ONLYOFFICE/DocumentServer>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

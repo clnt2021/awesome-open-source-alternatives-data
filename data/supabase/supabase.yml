@@ -1,0 +1,11 @@
+name: "Supabase"
+description: "Postgres-based backend platform bundling authentication, instant APIs, storage, realtime subscriptions and edge functions."
+source_url: "https://supabase.com"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "backend"
+icon_url: "https://icons.duckduckgo.com/ip3/supabase.com.ico"
+markdown: "## Details\n\n- Alternative to: Firebase\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://supabase.com>\n- Repository: <https://github.com/supabase/supabase>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

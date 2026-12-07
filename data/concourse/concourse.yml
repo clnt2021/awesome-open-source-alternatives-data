@@ -1,0 +1,10 @@
+name: "Concourse"
+description: "Continuous integration system that models pipelines as resources, jobs and tasks run in containers."
+source_url: "https://concourse-ci.org"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/concourse-ci.org.ico"
+markdown: "## Details\n\n- Alternative to: CircleCI\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://concourse-ci.org>\n- Repository: <https://github.com/concourse/concourse>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

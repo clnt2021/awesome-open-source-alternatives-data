@@ -1,0 +1,10 @@
+name: "Mumble"
+description: "Low-latency voice chat application with positional audio, popular among gamers."
+source_url: "https://www.mumble.info"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mumble.info.ico"
+markdown: "## Details\n\n- Alternative to: Discord, TeamSpeak\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.mumble.info>\n- Repository: <https://github.com/mumble-voip/mumble>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:27"

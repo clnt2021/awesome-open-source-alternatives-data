@@ -1,0 +1,11 @@
+name: "TYPO3"
+description: "PHP enterprise content management system with multi-site and multilingual features."
+source_url: "https://typo3.org"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/typo3.org.ico"
+markdown: "## Details\n\n- Alternative to: Adobe Experience Manager\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://typo3.org>\n- Repository: <https://github.com/TYPO3/typo3>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

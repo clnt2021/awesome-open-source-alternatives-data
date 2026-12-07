@@ -1,0 +1,11 @@
+name: "Rybbit"
+description: "Web analytics with session replay, funnels and a privacy-focused data model."
+source_url: "https://rybbit.com"
+category: "Analytics"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "web-analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/rybbit.com.ico"
+markdown: "## Details\n\n- Alternative to: Google Analytics\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rybbit.com>\n- Repository: <https://github.com/rybbit-io/rybbit>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

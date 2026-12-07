@@ -1,0 +1,11 @@
+name: "NocoDB"
+description: "Turns SQL databases into a spreadsheet interface with views, forms and generated APIs."
+source_url: "https://nocodb.com"
+category: "Data & Databases"
+tags:
+  - "source-available"
+  - "self-hosted"
+  - "no-code-database"
+icon_url: "https://icons.duckduckgo.com/ip3/nocodb.com.ico"
+markdown: "## Details\n\n- Alternative to: Airtable\n- Language: TypeScript\n\n## Links\n\n- Website: <https://nocodb.com>\n- Repository: <https://github.com/nocodb/nocodb>\n\nLicense: SUL-1.0.\n"
+updated_at: "2026-12-07 17:27"

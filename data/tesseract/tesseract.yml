@@ -1,0 +1,11 @@
+name: "Tesseract"
+description: "OCR engine that recognizes text in images in over a hundred languages."
+source_url: "https://tesseract-ocr.github.io/"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/tesseract-ocr.github.io.ico"
+markdown: "## Details\n\n- Alternative to: ABBYY FineReader, Google Cloud Vision\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tesseract-ocr.github.io/>\n- Repository: <https://github.com/tesseract-ocr/tesseract>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

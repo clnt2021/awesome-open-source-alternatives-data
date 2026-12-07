@@ -1,0 +1,11 @@
+name: "OpenHands"
+description: "Agent platform that edits code, runs commands and browses the web to complete software tasks."
+source_url: "https://openhands.dev"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/openhands.dev.ico"
+markdown: "## Details\n\n- Alternative to: Devin\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openhands.dev>\n- Repository: <https://github.com/OpenHands/OpenHands>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Gogs"
+description: "Painless self-hosted Git service written in Go, designed for low resource use."
+source_url: "https://gogs.io"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/gogs.io.ico"
+markdown: "## Details\n\n- Alternative to: GitHub\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gogs.io>\n- Repository: <https://github.com/gogs/gogs>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "n8n"
+description: "Workflow automation tool with a node editor, hundreds of integrations and code steps when needed."
+source_url: "https://n8n.io"
+category: "Productivity & Office"
+tags:
+  - "source-available"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/n8n.io.ico"
+markdown: "## Details\n\n- Alternative to: Zapier\n- Language: TypeScript\n\n## Links\n\n- Website: <https://n8n.io>\n- Repository: <https://github.com/n8n-io/n8n>\n\nLicense: SUL-1.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Ardour"
+description: "Digital audio workstation for recording, editing and mixing multi-track audio."
+source_url: "http://ardour.org"
+category: "Design & Media"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/ardour.org.ico"
+markdown: "## Details\n\n- Alternative to: Pro Tools\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://ardour.org>\n- Repository: <https://github.com/Ardour/ardour>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

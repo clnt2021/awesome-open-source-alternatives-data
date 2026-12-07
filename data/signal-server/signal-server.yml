@@ -1,0 +1,11 @@
+name: "Signal Server"
+description: "Server software behind the Signal messenger, which handles registration and message delivery for encrypted chats."
+source_url: "https://signal.org/"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "chat"
+icon_url: "https://icons.duckduckgo.com/ip3/signal.org.ico"
+markdown: "## Details\n\n- Alternative to: WhatsApp\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://signal.org/>\n- Repository: <https://github.com/signalapp/Signal-Server>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Lago"
+description: "Usage-based billing engine that meters events, builds invoices and manages subscriptions and plans."
+source_url: "https://www.getlago.com"
+category: "Finance & Accounting"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getlago.com.ico"
+markdown: "## Details\n\n- Alternative to: Stripe Billing, Chargebee\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.getlago.com>\n- Repository: <https://github.com/getlago/lago>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

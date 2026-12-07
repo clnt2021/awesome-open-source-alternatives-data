@@ -1,0 +1,11 @@
+name: "Zabbix"
+description: "Enterprise monitoring for networks, servers and applications with alerting and dashboards."
+source_url: "https://www.zabbix.com/"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zabbix.com.ico"
+markdown: "## Details\n\n- Alternative to: SolarWinds, Datadog\n- Language: Go Template\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.zabbix.com/>\n- Repository: <https://github.com/zabbix/zabbix>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Semgrep"
+description: "Static analysis tool that finds bugs and security issues using patterns that look like the source code."
+source_url: "https://semgrep.dev"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/semgrep.dev.ico"
+markdown: "## Details\n\n- Alternative to: Snyk Code, Checkmarx\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://semgrep.dev>\n- Repository: <https://github.com/semgrep/semgrep>\n\nLicense: LGPL-2.1.\n"
+updated_at: "2026-12-07 17:27"

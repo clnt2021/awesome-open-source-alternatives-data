@@ -1,0 +1,10 @@
+name: "Redmine"
+description: "Flexible issue tracker with multiple projects, roles, wikis, Gantt charts and a large plugin ecosystem."
+source_url: "https://www.redmine.org"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.redmine.org.ico"
+markdown: "## Details\n\n- Alternative to: Jira\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.redmine.org>\n- Repository: <https://github.com/redmine/redmine>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

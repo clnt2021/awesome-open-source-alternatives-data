@@ -1,0 +1,32 @@
+- id: productivity-and-office
+  name: "Productivity & Office"
+- id: communication-and-chat
+  name: "Communication & Chat"
+- id: project-management
+  name: "Project Management"
+- id: analytics
+  name: "Analytics"
+- id: crm-and-sales
+  name: "CRM & Sales"
+- id: design-and-media
+  name: "Design & Media"
+- id: developer-tools
+  name: "Developer Tools"
+- id: cloud-and-infrastructure
+  name: "Cloud & Infrastructure"
+- id: security-and-auth
+  name: "Security & Auth"
+- id: finance-and-accounting
+  name: "Finance & Accounting"
+- id: cms-and-websites
+  name: "CMS & Websites"
+- id: ai-and-machine-learning
+  name: "AI & Machine Learning"
+- id: customer-support
+  name: "Customer Support"
+- id: marketing-and-email
+  name: "Marketing & Email"
+- id: hr-and-operations
+  name: "HR & Operations"
+- id: data-and-databases
+  name: "Data & Databases"

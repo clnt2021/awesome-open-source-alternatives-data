@@ -1,0 +1,11 @@
+name: "Documenso"
+description: "Document signing platform with templates, signing links and audit logs that can be hosted on your own servers."
+source_url: "https://documenso.com"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-signature"
+icon_url: "https://icons.duckduckgo.com/ip3/documenso.com.ico"
+markdown: "## Details\n\n- Alternative to: DocuSign\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://documenso.com>\n- Repository: <https://github.com/documenso/documenso>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

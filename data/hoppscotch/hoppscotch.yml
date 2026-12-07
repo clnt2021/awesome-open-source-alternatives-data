@@ -1,0 +1,11 @@
+name: "Hoppscotch"
+description: "Browser-based client for building and testing REST, GraphQL and realtime API requests, with shared workspaces and a self-hostable edition."
+source_url: "https://hoppscotch.io"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/hoppscotch.io.ico"
+markdown: "## Details\n\n- Alternative to: Postman\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://hoppscotch.io>\n- Repository: <https://github.com/hoppscotch/hoppscotch>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

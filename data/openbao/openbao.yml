@@ -1,0 +1,10 @@
+name: "OpenBao"
+description: "Fork of Vault for storing secrets, encrypting data and issuing credentials under a Linux Foundation project."
+source_url: "https://openbao.org/"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/openbao.org.ico"
+markdown: "## Details\n\n- Alternative to: HashiCorp Vault\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openbao.org/>\n- Repository: <https://github.com/openbao/openbao>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

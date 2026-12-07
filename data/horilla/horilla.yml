@@ -1,0 +1,10 @@
+name: "Horilla"
+description: "HRMS with recruitment, onboarding, attendance, leave and payroll features."
+source_url: "https://www.horilla.com/"
+category: "HR & Operations"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.horilla.com.ico"
+markdown: "## Details\n\n- Alternative to: BambooHR\n- Language: HTML\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.horilla.com/>\n- Repository: <https://github.com/horilla/horilla-hr>\n\nLicense: LGPL-2.1.\n"
+updated_at: "2026-12-07 17:27"

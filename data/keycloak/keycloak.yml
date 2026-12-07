@@ -1,0 +1,11 @@
+name: "Keycloak"
+description: "Identity and access management server with single sign-on, OpenID Connect, SAML, user federation and an admin console."
+source_url: "https://www.keycloak.org"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "sso"
+icon_url: "https://icons.duckduckgo.com/ip3/www.keycloak.org.ico"
+markdown: "## Details\n\n- Alternative to: Okta, Auth0\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.keycloak.org>\n- Repository: <https://github.com/keycloak/keycloak>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

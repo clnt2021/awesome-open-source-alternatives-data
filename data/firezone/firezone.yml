@@ -1,0 +1,11 @@
+name: "Firezone"
+description: "WireGuard-based remote access gateway with identity provider integration and per-resource access policies."
+source_url: "https://www.firezone.dev"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "vpn"
+icon_url: "https://icons.duckduckgo.com/ip3/www.firezone.dev.ico"
+markdown: "## Details\n\n- Alternative to: OpenVPN Access Server\n- Language: Elixir\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.firezone.dev>\n- Repository: <https://github.com/firezone/firezone>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

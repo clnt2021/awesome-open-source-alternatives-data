@@ -1,0 +1,10 @@
+name: "Gitea"
+description: "Lightweight Git hosting service with pull requests, issues, packages and CI in a single binary."
+source_url: "https://gitea.com"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/gitea.com.ico"
+markdown: "## Details\n\n- Alternative to: GitHub\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gitea.com>\n- Repository: <https://github.com/go-gitea/gitea>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

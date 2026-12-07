@@ -1,0 +1,11 @@
+name: "Jitsu"
+description: "Event collection and data pipeline tool that streams website and app events into warehouses and other destinations."
+source_url: "https://jitsu.com"
+category: "Analytics"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "data-pipeline"
+icon_url: "https://icons.duckduckgo.com/ip3/jitsu.com.ico"
+markdown: "## Details\n\n- Alternative to: Segment\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jitsu.com>\n- Repository: <https://github.com/jitsucom/jitsu>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Umbraco"
+description: ".NET content management system with a customizable backoffice and flexible document types."
+source_url: "https://umbraco.com"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/umbraco.com.ico"
+markdown: "## Details\n\n- Alternative to: Sitecore\n- Language: C#\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://umbraco.com>\n- Repository: <https://github.com/umbraco/Umbraco-CMS>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

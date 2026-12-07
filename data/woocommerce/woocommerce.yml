@@ -1,0 +1,11 @@
+name: "WooCommerce"
+description: "E-commerce plugin that adds a store, checkout and orders to WordPress sites."
+source_url: "https://woocommerce.com"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/woocommerce.com.ico"
+markdown: "## Details\n\n- Alternative to: Shopify\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://woocommerce.com>\n- Repository: <https://github.com/woocommerce/woocommerce>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

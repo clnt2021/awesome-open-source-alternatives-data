@@ -1,0 +1,11 @@
+name: "DocuSeal"
+description: "Builds fillable PDF forms and collects legally binding electronic signatures, with an API and email notifications."
+source_url: "https://www.docuseal.com"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-signature"
+icon_url: "https://icons.duckduckgo.com/ip3/www.docuseal.com.ico"
+markdown: "## Details\n\n- Alternative to: DocuSign\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.docuseal.com>\n- Repository: <https://github.com/docusealco/docuseal>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

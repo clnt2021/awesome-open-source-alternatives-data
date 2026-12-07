@@ -1,0 +1,11 @@
+name: "Spree Commerce"
+description: "Ruby on Rails commerce platform with an API, admin dashboard and multi-store support."
+source_url: "https://spreecommerce.org"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/spreecommerce.org.ico"
+markdown: "## Details\n\n- Alternative to: Shopify\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://spreecommerce.org>\n- Repository: <https://github.com/spree/spree>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:27"

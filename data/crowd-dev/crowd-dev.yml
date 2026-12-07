@@ -1,0 +1,10 @@
+name: "crowd.dev"
+description: "Collects community activity from GitHub, Discord and other places into one view of contributors and engagement."
+source_url: "https://github.com/linuxfoundation/crowd.dev"
+category: "Marketing & Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Alternative to: Orbit, Common Room, Commsor\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/linuxfoundation/crowd.dev>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

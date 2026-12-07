@@ -1,0 +1,11 @@
+name: "XWiki"
+description: "Java wiki platform with structured data, scripting and an extension ecosystem for knowledge management."
+source_url: "http://platform.xwiki.org/"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.xwiki.org.ico"
+markdown: "## Details\n\n- Alternative to: Confluence\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://platform.xwiki.org/>\n- Repository: <https://github.com/xwiki/xwiki-platform>\n\nLicense: LGPL-2.1.\n"
+updated_at: "2026-12-07 17:27"

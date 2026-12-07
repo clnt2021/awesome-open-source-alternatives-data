@@ -1,0 +1,10 @@
+name: "GLPI"
+description: "IT service management and asset inventory with ticketing, contracts and a self-service portal."
+source_url: "https://glpi-project.org"
+category: "HR & Operations"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/glpi-project.org.ico"
+markdown: "## Details\n\n- Alternative to: ServiceNow\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://glpi-project.org>\n- Repository: <https://github.com/glpi-project/glpi>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

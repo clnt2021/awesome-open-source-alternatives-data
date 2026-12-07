@@ -1,0 +1,11 @@
+name: "Shynet"
+description: "Self-hosted web analytics tool that records visits and page details without relying on cookies, and can still count visitors when the browser blocks scripts."
+source_url: "https://github.com/milesmcc/shynet"
+category: "Analytics"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "web-analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Alternative to: Google Analytics\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/milesmcc/shynet>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,14 @@
+## Details
+
+- Alternative to: Otter.ai, Rev
+- Language: Python
+
+## Pricing
+
+Open Source.
+
+## Links
+
+- Website: <https://github.com/openai/whisper>
+
+License: MIT.

@@ -1,0 +1,11 @@
+name: "Dokku"
+description: "Small Docker-powered platform as a service that deploys apps through a git push to your own server."
+source_url: "https://dokku.com"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "paas"
+icon_url: "https://icons.duckduckgo.com/ip3/dokku.com.ico"
+markdown: "## Details\n\n- Alternative to: Heroku\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dokku.com>\n- Repository: <https://github.com/dokku/dokku>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

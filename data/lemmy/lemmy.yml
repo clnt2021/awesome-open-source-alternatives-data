@@ -1,0 +1,10 @@
+name: "Lemmy"
+description: "Federated link aggregator and discussion forum where communities live on independent servers."
+source_url: "https://join-lemmy.org"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/join-lemmy.org.ico"
+markdown: "## Details\n\n- Alternative to: Reddit\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://join-lemmy.org>\n- Repository: <https://github.com/LemmyNet/lemmy>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

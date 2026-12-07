@@ -1,0 +1,11 @@
+name: "Coroot"
+description: "Observability tool that uses eBPF to build service maps and find root causes without code changes."
+source_url: "https://coroot.com"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/coroot.com.ico"
+markdown: "## Details\n\n- Alternative to: Datadog\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://coroot.com>\n- Repository: <https://github.com/coroot/coroot>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Filestash"
+description: "Web file manager that gives a browser interface to FTP, SFTP, S3, WebDAV and other storage backends."
+source_url: "https://www.filestash.app/"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "storage"
+icon_url: "https://icons.duckduckgo.com/ip3/www.filestash.app.ico"
+markdown: "## Details\n\n- Alternative to: Dropbox, Google Drive\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.filestash.app/>\n- Repository: <https://github.com/mickael-kerjean/filestash>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

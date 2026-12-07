@@ -1,0 +1,12 @@
+name: "LibreChat"
+description: "Chat application that unifies many AI providers with agents, file uploads and multi-user accounts."
+source_url: "https://librechat.ai/"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "chat-interface"
+icon_url: "https://icons.duckduckgo.com/ip3/librechat.ai.ico"
+markdown: "## Details\n\n- Alternative to: ChatGPT\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://librechat.ai/>\n- Repository: <https://github.com/LibreChat-AI/LibreChat>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

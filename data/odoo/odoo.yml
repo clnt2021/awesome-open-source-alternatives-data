@@ -1,0 +1,10 @@
+name: "Odoo"
+description: "Suite of business apps that includes CRM, accounting, inventory, manufacturing, website and HR modules."
+source_url: "https://www.odoo.com"
+category: "HR & Operations"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.odoo.com.ico"
+markdown: "## Details\n\n- Alternative to: SAP, NetSuite\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.odoo.com>\n- Repository: <https://github.com/odoo/odoo>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

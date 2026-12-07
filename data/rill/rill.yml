@@ -1,0 +1,11 @@
+name: "Rill"
+description: "Business intelligence tool that builds fast metric dashboards from SQL and files with a code-first approach."
+source_url: "https://www.rilldata.com"
+category: "Analytics"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "dashboards"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rilldata.com.ico"
+markdown: "## Details\n\n- Alternative to: Looker\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.rilldata.com>\n- Repository: <https://github.com/rilldata/rill>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

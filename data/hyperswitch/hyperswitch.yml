@@ -1,0 +1,10 @@
+name: "Hyperswitch"
+description: "Payments switch that routes transactions across multiple payment processors through one API."
+source_url: "https://hyperswitch.io/"
+category: "Finance & Accounting"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/hyperswitch.io.ico"
+markdown: "## Details\n\n- Alternative to: Stripe\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://hyperswitch.io/>\n- Repository: <https://github.com/juspay/hyperswitch>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "RudderStack"
+description: "Customer data pipeline that collects events from sites and apps and routes them to warehouses and marketing tools."
+source_url: "https://www.rudderstack.com/"
+category: "Analytics"
+tags:
+  - "source-available"
+  - "self-hosted"
+  - "data-pipeline"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rudderstack.com.ico"
+markdown: "## Details\n\n- Alternative to: Segment\n- Language: Go\n\n## Links\n\n- Website: <https://www.rudderstack.com/>\n- Repository: <https://github.com/rudderlabs/rudder-server>\n\nLicense: Elastic-2.0.\n"
+updated_at: "2026-12-07 17:27"

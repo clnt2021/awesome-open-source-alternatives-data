@@ -1,0 +1,10 @@
+name: "Woodpecker CI"
+description: "Container-based continuous integration engine that runs pipelines defined in YAML."
+source_url: "https://woodpecker-ci.org"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/woodpecker-ci.org.ico"
+markdown: "## Details\n\n- Alternative to: CircleCI, Travis CI\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://woodpecker-ci.org>\n- Repository: <https://github.com/woodpecker-ci/woodpecker>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

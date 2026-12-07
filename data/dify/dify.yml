@@ -1,0 +1,11 @@
+name: "Dify"
+description: "Platform for building LLM applications with workflows, retrieval, agents and observability."
+source_url: "https://dify.ai"
+category: "AI & Machine Learning"
+tags:
+  - "source-available"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/dify.ai.ico"
+markdown: "## Details\n\n- Alternative to: OpenAI Assistants\n- Language: Python\n\n## Links\n\n- Website: <https://dify.ai>\n- Repository: <https://github.com/langgenius/dify>\n\nLicense: Dify Open Source License.\n"
+updated_at: "2026-12-07 17:27"

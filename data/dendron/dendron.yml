@@ -1,0 +1,11 @@
+name: "Dendron"
+description: "Hierarchical Markdown note system that lives inside the VS Code editor."
+source_url: "https://wiki.dendron.so"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "notes"
+icon_url: "https://icons.duckduckgo.com/ip3/wiki.dendron.so.ico"
+markdown: "## Details\n\n- Alternative to: Roam Research\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wiki.dendron.so>\n- Repository: <https://github.com/dendronhq/dendron>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

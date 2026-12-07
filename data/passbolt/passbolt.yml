@@ -1,0 +1,11 @@
+name: "Passbolt"
+description: "Password manager designed for teams, using OpenPGP to share credentials securely."
+source_url: "https://passbolt.com"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "passwords"
+icon_url: "https://icons.duckduckgo.com/ip3/passbolt.com.ico"
+markdown: "## Details\n\n- Alternative to: 1Password\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://passbolt.com>\n- Repository: <https://github.com/passbolt/passbolt_api>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Dolibarr"
+description: "Modular ERP and CRM covering invoicing, inventory, contacts, projects and accounting for small organizations."
+source_url: "https://www.dolibarr.org"
+category: "HR & Operations"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dolibarr.org.ico"
+markdown: "## Details\n\n- Alternative to: Odoo, Microsoft Dynamics\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.dolibarr.org>\n- Repository: <https://github.com/Dolibarr/dolibarr>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

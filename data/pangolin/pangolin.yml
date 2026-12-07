@@ -1,0 +1,10 @@
+name: "Pangolin"
+description: "Tunneled reverse proxy with identity-aware access for exposing private services without opening ports."
+source_url: "https://pangolin.net"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/pangolin.net.ico"
+markdown: "## Details\n\n- Alternative to: Cloudflare Tunnel\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pangolin.net>\n- Repository: <https://github.com/fosrl/pangolin>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

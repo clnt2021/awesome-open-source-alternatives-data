@@ -1,0 +1,10 @@
+name: "Formbricks"
+description: "Survey and experience management tool for in-app, website and link surveys, with targeting and response analysis."
+source_url: "https://formbricks.com"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/formbricks.com.ico"
+markdown: "## Details\n\n- Alternative to: Typeform, Google Forms\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://formbricks.com>\n- Repository: <https://github.com/formbricks/formbricks>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Ente"
+description: "End-to-end encrypted photo storage with mobile apps and a separate authenticator app for two-factor codes."
+source_url: "https://ente.com"
+category: "Design & Media"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/ente.com.ico"
+markdown: "## Details\n\n- Alternative to: Google Photos, iCloud Photos\n- Language: Dart\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ente.com>\n- Repository: <https://github.com/ente/ente>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

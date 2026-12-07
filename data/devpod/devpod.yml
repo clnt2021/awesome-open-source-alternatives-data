@@ -1,0 +1,10 @@
+name: "DevPod"
+description: "Client-only tool that creates dev environments from devcontainer files on any provider."
+source_url: "https://devpod.sh"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/devpod.sh.ico"
+markdown: "## Details\n\n- Alternative to: GitHub Codespaces\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://devpod.sh>\n- Repository: <https://github.com/loft-sh/devpod>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,72 @@
+- id: ai-powered
+  name: "AI-Powered"
+- id: api
+  name: "API"
+- id: api-gateway
+  name: "API Gateway"
+- id: auth
+  name: "Auth"
+- id: backend
+  name: "Backend"
+- id: chat
+  name: "Chat"
+- id: chat-interface
+  name: "Chat Interface"
+- id: cms
+  name: "CMS"
+- id: crm
+  name: "CRM"
+- id: dashboards
+  name: "Dashboards"
+- id: data-pipeline
+  name: "Data Pipeline"
+- id: e-commerce
+  name: "E-Commerce"
+- id: e-signature
+  name: "E-Signature"
+- id: email
+  name: "Email"
+- id: headless-cms
+  name: "Headless CMS"
+- id: helpdesk
+  name: "Helpdesk"
+- id: internal-tools
+  name: "Internal Tools"
+- id: mlops
+  name: "MLOps"
+- id: monitoring
+  name: "Monitoring"
+- id: no-code-database
+  name: "No-Code Database"
+- id: notes
+  name: "Notes"
+- id: open-source
+  name: "Open Source"
+- id: paas
+  name: "PaaS"
+- id: passwords
+  name: "Passwords"
+- id: project-management
+  name: "Project Management"
+- id: search
+  name: "Search"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: source-available
+  name: "Source-Available"
+- id: sso
+  name: "SSO"
+- id: storage
+  name: "Storage"
+- id: time-series
+  name: "Time Series"
+- id: vector-db
+  name: "Vector DB"
+- id: video-meetings
+  name: "Video Meetings"
+- id: vpn
+  name: "VPN"
+- id: web-analytics
+  name: "Web Analytics"
+- id: wiki
+  name: "Wiki"

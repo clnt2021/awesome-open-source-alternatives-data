@@ -1,0 +1,10 @@
+name: "Mixpost"
+description: "Social media management software for scheduling and publishing posts from your own server."
+source_url: "https://mixpost.app"
+category: "Marketing & Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/mixpost.app.ico"
+markdown: "## Details\n\n- Alternative to: Buffer, Hootsuite\n- Language: Vue\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mixpost.app>\n- Repository: <https://github.com/inovector/mixpost>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

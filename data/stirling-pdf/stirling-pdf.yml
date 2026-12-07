@@ -1,0 +1,10 @@
+name: "Stirling PDF"
+description: "Web tool with dozens of PDF operations such as merge, split, compress, convert, sign and OCR."
+source_url: "https://www.stirling.com/"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.stirling.com.ico"
+markdown: "## Details\n\n- Alternative to: Adobe Acrobat\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.stirling.com/>\n- Repository: <https://github.com/Stirling-Tools/Stirling-PDF>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

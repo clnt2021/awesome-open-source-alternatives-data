@@ -1,0 +1,12 @@
+name: "LobeHub"
+description: "Platform for AI agents that take requests from Discord, Slack or Telegram, hand coding work to tools such as Claude Code or Codex, and return results for review. Formerly known as Lobe Chat."
+source_url: "https://lobehub.com"
+category: "AI & Machine Learning"
+tags:
+  - "source-available"
+  - "self-hosted"
+  - "ai-powered"
+  - "chat-interface"
+icon_url: "https://icons.duckduckgo.com/ip3/lobehub.com.ico"
+markdown: "## Details\n\n- Alternative to: ChatGPT\n- Language: TypeScript\n\n## Links\n\n- Website: <https://lobehub.com>\n- Repository: <https://github.com/lobehub/lobehub>\n\nLicense: LobeHub Community License.\n"
+updated_at: "2026-12-07 17:27"

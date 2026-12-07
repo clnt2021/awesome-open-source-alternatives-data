@@ -1,0 +1,10 @@
+name: "Gotify"
+description: "Server for sending and receiving push notifications through a REST API and a web interface."
+source_url: "https://gotify.net"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/gotify.net.ico"
+markdown: "## Details\n\n- Alternative to: Pushover\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gotify.net>\n- Repository: <https://github.com/gotify/server>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

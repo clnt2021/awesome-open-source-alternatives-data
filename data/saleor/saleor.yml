@@ -1,0 +1,11 @@
+name: "Saleor"
+description: "Headless commerce platform with a GraphQL API, a dashboard and multi-channel selling, built on Python and Django."
+source_url: "https://saleor.io"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/saleor.io.ico"
+markdown: "## Details\n\n- Alternative to: Shopify, Ecwid\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://saleor.io>\n- Repository: <https://github.com/saleor/saleor>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:27"

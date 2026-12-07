@@ -1,0 +1,11 @@
+name: "Shopware"
+description: "PHP e-commerce platform with an admin, storefront and API, built on Symfony."
+source_url: "https://shopware.com"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/shopware.com.ico"
+markdown: "## Details\n\n- Alternative to: Shopify, Adobe Commerce\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://shopware.com>\n- Repository: <https://github.com/shopware/shopware>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Papermark"
+description: "Document sharing tool with tracked links, viewer analytics and data rooms for pitch decks and proposals."
+source_url: "https://www.papermark.com"
+category: "CRM & Sales"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.papermark.com.ico"
+markdown: "## Details\n\n- Alternative to: DocSend\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.papermark.com>\n- Repository: <https://github.com/papermark/papermark>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

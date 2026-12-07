@@ -1,0 +1,11 @@
+name: "dyrector.io"
+description: "Platform for managing and deploying containerized applications across servers with versioned configuration."
+source_url: "https://dyrectorio.com"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "paas"
+icon_url: "https://icons.duckduckgo.com/ip3/dyrectorio.com.ico"
+markdown: "## Details\n\n- Alternative to: Heroku\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dyrectorio.com>\n- Repository: <https://github.com/dyrector-io/dyrectorio>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

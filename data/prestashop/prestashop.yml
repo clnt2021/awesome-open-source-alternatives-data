@@ -1,0 +1,11 @@
+name: "PrestaShop"
+description: "PHP e-commerce platform with product catalog, checkout, modules and themes."
+source_url: "https://www.prestashop-project.org/"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/www.prestashop-project.org.ico"
+markdown: "## Details\n\n- Alternative to: Shopify\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.prestashop-project.org/>\n- Repository: <https://github.com/PrestaShop/PrestaShop>\n\nLicense: OSL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Valkey"
+description: "In-memory key-value database forked from Redis under the Linux Foundation."
+source_url: "https://valkey.io"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/valkey.io.ico"
+markdown: "## Details\n\n- Alternative to: Redis\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://valkey.io>\n- Repository: <https://github.com/valkey-io/valkey>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:27"

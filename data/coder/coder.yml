@@ -1,0 +1,10 @@
+name: "Coder"
+description: "Self-hosted platform that provisions cloud development workspaces from Terraform templates, for human developers and coding agents."
+source_url: "https://coder.com"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/coder.com.ico"
+markdown: "## Details\n\n- Alternative to: GitHub Codespaces\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://coder.com>\n- Repository: <https://github.com/coder/coder>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

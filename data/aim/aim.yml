@@ -1,0 +1,12 @@
+name: "Aim"
+description: "Experiment tracker with a UI for comparing machine learning runs and metrics."
+source_url: "https://aimstack.io"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "mlops"
+icon_url: "https://icons.duckduckgo.com/ip3/aimstack.io.ico"
+markdown: "## Details\n\n- Alternative to: Weights & Biases\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://aimstack.io>\n- Repository: <https://github.com/aimhubio/aim>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

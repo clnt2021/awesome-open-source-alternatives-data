@@ -1,0 +1,11 @@
+name: "VictoriaMetrics"
+description: "Time series database and monitoring solution compatible with Prometheus, aimed at low resource use."
+source_url: "https://victoriametrics.com/"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/victoriametrics.com.ico"
+markdown: "## Details\n\n- Alternative to: Datadog, New Relic\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://victoriametrics.com/>\n- Repository: <https://github.com/VictoriaMetrics/VictoriaMetrics>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

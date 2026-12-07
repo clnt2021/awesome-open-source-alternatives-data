@@ -1,0 +1,11 @@
+name: "Fusio"
+description: "API management platform for building, documenting and publishing APIs, with developer portal and rate limiting."
+source_url: "https://www.fusio-project.org"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api-gateway"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fusio-project.org.ico"
+markdown: "## Details\n\n- Alternative to: Postman\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.fusio-project.org>\n- Repository: <https://github.com/apioo/fusio>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

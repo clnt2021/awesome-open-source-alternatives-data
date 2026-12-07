@@ -1,0 +1,11 @@
+name: "Upptime"
+description: "Uptime monitor and status page powered by GitHub Actions and GitHub Pages."
+source_url: "https://upptime.js.org"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/upptime.js.org.ico"
+markdown: "## Details\n\n- Alternative to: Pingdom, Statuspage\n- Language: Markdown\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://upptime.js.org>\n- Repository: <https://github.com/upptime/upptime>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

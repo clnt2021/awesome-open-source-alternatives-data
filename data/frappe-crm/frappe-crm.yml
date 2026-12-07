@@ -1,0 +1,11 @@
+name: "Frappe CRM"
+description: "CRM for managing leads, deals and customer communication, built on the Frappe framework."
+source_url: "https://frappe.io/crm"
+category: "CRM & Sales"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "crm"
+icon_url: "https://icons.duckduckgo.com/ip3/frappe.io.ico"
+markdown: "## Details\n\n- Alternative to: Salesforce, HubSpot\n- Language: Vue\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://frappe.io/crm>\n- Repository: <https://github.com/frappe/crm>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

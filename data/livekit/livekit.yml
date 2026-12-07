@@ -1,0 +1,11 @@
+name: "LiveKit"
+description: "Real-time audio and video infrastructure based on WebRTC, with SDKs for building calling and AI voice apps."
+source_url: "https://livekit.com/"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "video-meetings"
+icon_url: "https://icons.duckduckgo.com/ip3/livekit.com.ico"
+markdown: "## Details\n\n- Alternative to: Twilio, Agora\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://livekit.com/>\n- Repository: <https://github.com/livekit/livekit>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

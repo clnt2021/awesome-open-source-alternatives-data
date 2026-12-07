@@ -1,0 +1,11 @@
+name: "Logto"
+description: "Identity service with sign-in, multi-tenancy, SSO and role-based access control for apps."
+source_url: "https://logto.io"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "auth"
+icon_url: "https://icons.duckduckgo.com/ip3/logto.io.ico"
+markdown: "## Details\n\n- Alternative to: Auth0\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://logto.io>\n- Repository: <https://github.com/logto-io/logto>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "CloudQuery"
+description: "Self-hosted inventory of resources across AWS, Azure and GCP accounts, kept in your own environment so you can see what runs, who owns it and what changed."
+source_url: "https://cloudquery.io"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudquery.io.ico"
+markdown: "## Details\n\n- Alternative to: AWS Config, Google Cloud Asset Inventory\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cloudquery.io>\n- Repository: <https://github.com/cloudquery/cloudquery>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

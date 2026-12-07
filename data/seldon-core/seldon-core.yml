@@ -1,0 +1,12 @@
+name: "Seldon Core"
+description: "Kubernetes framework for deploying, scaling and monitoring machine learning models in production."
+source_url: "https://github.com/SeldonIO/seldon-core"
+category: "AI & Machine Learning"
+tags:
+  - "source-available"
+  - "self-hosted"
+  - "ai-powered"
+  - "mlops"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Alternative to: AWS SageMaker, Google Vertex AI\n- Language: Go\n\n## Links\n\n- Website: <https://github.com/SeldonIO/seldon-core>\n\nLicense: BUSL-1.1.\n"
+updated_at: "2026-12-07 17:27"

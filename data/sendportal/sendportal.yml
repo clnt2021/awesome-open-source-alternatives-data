@@ -1,0 +1,10 @@
+name: "SendPortal"
+description: "Laravel application for sending email campaigns through providers such as Amazon SES or Mailgun."
+source_url: "https://sendportal.io"
+category: "Marketing & Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/sendportal.io.ico"
+markdown: "## Details\n\n- Alternative to: Mailchimp\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sendportal.io>\n- Repository: <https://github.com/mettle/sendportal>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

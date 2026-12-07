@@ -1,0 +1,11 @@
+name: "Chroma"
+description: "Embedding database for AI applications with simple APIs for storing and querying vectors."
+source_url: "https://www.trychroma.com/"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "vector-db"
+icon_url: "https://icons.duckduckgo.com/ip3/www.trychroma.com.ico"
+markdown: "## Details\n\n- Alternative to: Pinecone\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.trychroma.com/>\n- Repository: <https://github.com/chroma-core/chroma>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

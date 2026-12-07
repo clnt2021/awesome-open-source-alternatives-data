@@ -1,0 +1,11 @@
+name: "OpenVidu"
+description: "Platform for adding video calls and streaming to web and mobile applications."
+source_url: "https://openvidu.io"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "video-meetings"
+icon_url: "https://icons.duckduckgo.com/ip3/openvidu.io.ico"
+markdown: "## Details\n\n- Alternative to: Twilio\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openvidu.io>\n- Repository: <https://github.com/OpenVidu/openvidu>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

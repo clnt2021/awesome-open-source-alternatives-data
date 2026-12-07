@@ -1,0 +1,11 @@
+name: "ClickStack"
+description: "Open source observability stack from ClickHouse, now branded ClickStack, for OpenTelemetry data. It keeps logs, metrics and traces together with long-term retention and fast queries over high-cardinality data."
+source_url: "https://clickhouse.com/clickstack"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/clickhouse.com.ico"
+markdown: "## Details\n\n- Alternative to: Datadog\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://clickhouse.com/clickstack>\n- Repository: <https://github.com/ClickHouse/ClickStack>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

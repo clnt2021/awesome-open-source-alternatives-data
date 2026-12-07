@@ -1,0 +1,10 @@
+name: "Grafana Loki"
+description: "Log aggregation system that indexes labels instead of full text to keep storage costs down."
+source_url: "https://grafana.com/oss/loki"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/grafana.com.ico"
+markdown: "## Details\n\n- Alternative to: Splunk, Datadog\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://grafana.com/oss/loki>\n- Repository: <https://github.com/grafana/loki>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

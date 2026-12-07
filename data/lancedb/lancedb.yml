@@ -1,0 +1,11 @@
+name: "LanceDB"
+description: "Multimodal lakehouse for AI built on the Lance format, handling data curation, feature work, search and training-data management with its own compute, caching and indexing."
+source_url: "https://lancedb.com/"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "vector-db"
+icon_url: "https://icons.duckduckgo.com/ip3/lancedb.com.ico"
+markdown: "## Details\n\n- Alternative to: Pinecone\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lancedb.com/>\n- Repository: <https://github.com/lancedb/lancedb>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

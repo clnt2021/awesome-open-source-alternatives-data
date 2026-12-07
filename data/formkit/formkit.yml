@@ -1,0 +1,10 @@
+name: "FormKit"
+description: "Form framework for Vue and React with validation defined next to each input, self-structuring form data and composable inputs behind a compact single-component API."
+source_url: "https://formkit.com"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/formkit.com.ico"
+markdown: "## Details\n\n- Alternative to: Typeform\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://formkit.com>\n- Repository: <https://github.com/formkit/formkit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

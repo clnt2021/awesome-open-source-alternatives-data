@@ -1,0 +1,11 @@
+name: "Cockpit"
+description: "Headless CMS with a REST API, flexible content models and an admin panel."
+source_url: "https://getcockpit.com"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "headless-cms"
+icon_url: "https://icons.duckduckgo.com/ip3/getcockpit.com.ico"
+markdown: "## Details\n\n- Alternative to: Contentful\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getcockpit.com>\n- Repository: <https://github.com/Cockpit-HQ/Cockpit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

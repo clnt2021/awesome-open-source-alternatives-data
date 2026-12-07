@@ -1,0 +1,10 @@
+name: "Dub"
+description: "Link shortening and attribution platform with custom domains, analytics and an API."
+source_url: "https://dub.link"
+category: "Marketing & Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/dub.link.ico"
+markdown: "## Details\n\n- Alternative to: Bitly\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dub.link>\n- Repository: <https://github.com/dubinc/dub.link>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

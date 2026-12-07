@@ -1,0 +1,10 @@
+name: "Nextcloud"
+description: "Self-hosted file sync and collaboration platform with sharing, calendars, contacts and an app store."
+source_url: "https://nextcloud.com"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/nextcloud.com.ico"
+markdown: "## Details\n\n- Alternative to: Dropbox, Google Drive\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nextcloud.com>\n- Repository: <https://github.com/nextcloud/server>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "OBS Studio"
+description: "Software for recording and live streaming video with scenes, sources and plugins."
+source_url: "https://obsproject.com"
+category: "Design & Media"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/obsproject.com.ico"
+markdown: "## Details\n\n- Alternative to: XSplit, Streamlabs\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://obsproject.com>\n- Repository: <https://github.com/obsproject/obs-studio>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

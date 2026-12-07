@@ -1,0 +1,11 @@
+name: "Manticore Search"
+description: "Fast full-text search database with SQL and HTTP interfaces, evolved from the Sphinx search engine."
+source_url: "https://manticoresearch.com"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/manticoresearch.com.ico"
+markdown: "## Details\n\n- Alternative to: Elastic Cloud\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://manticoresearch.com>\n- Repository: <https://github.com/manticoresoftware/manticoresearch>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

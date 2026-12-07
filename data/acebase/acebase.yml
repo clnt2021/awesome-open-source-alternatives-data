@@ -1,0 +1,11 @@
+name: "AceBase"
+description: "Realtime NoSQL database for Node.js and browsers with live data subscriptions and optional synchronization."
+source_url: "https://github.com/appy-one/acebase"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "backend"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Alternative to: Firebase\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/appy-one/acebase>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

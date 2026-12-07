@@ -1,0 +1,11 @@
+name: "SuiteCRM"
+description: "PHP CRM covering sales, marketing and customer service, forked from SugarCRM Community."
+source_url: "https://www.suitecrm.com"
+category: "CRM & Sales"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "crm"
+icon_url: "https://icons.duckduckgo.com/ip3/www.suitecrm.com.ico"
+markdown: "## Details\n\n- Alternative to: Salesforce\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.suitecrm.com>\n- Repository: <https://github.com/SuiteCRM/SuiteCRM>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

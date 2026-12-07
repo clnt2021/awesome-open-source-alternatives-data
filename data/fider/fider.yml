@@ -1,0 +1,10 @@
+name: "Fider"
+description: "Feedback board where users suggest and vote on ideas so teams can see what matters most."
+source_url: "https://fider.io"
+category: "Customer Support"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/fider.io.ico"
+markdown: "## Details\n\n- Alternative to: UserVoice\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fider.io>\n- Repository: <https://github.com/getfider/fider>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

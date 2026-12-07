@@ -1,0 +1,11 @@
+name: "TimescaleDB"
+description: "PostgreSQL extension that adds time series storage, compression and continuous aggregates."
+source_url: "https://www.tigerdata.com/"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "time-series"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tigerdata.com.ico"
+markdown: "## Details\n\n- Alternative to: Kdb+\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.tigerdata.com/>\n- Repository: <https://github.com/timescale/timescaledb>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

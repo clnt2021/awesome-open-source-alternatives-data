@@ -1,0 +1,10 @@
+name: "Wekan"
+description: "Kanban board app with cards, swimlanes, WIP limits and many integrations."
+source_url: "https://wekan.fi"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/wekan.fi.ico"
+markdown: "## Details\n\n- Alternative to: Trello\n- Language: JavaScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wekan.fi>\n- Repository: <https://github.com/wekan/wekan>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Galene"
+description: "Small videoconferencing server that is simple to install and uses little CPU and bandwidth."
+source_url: "https://galene.org"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "video-meetings"
+icon_url: "https://icons.duckduckgo.com/ip3/galene.org.ico"
+markdown: "## Details\n\n- Alternative to: Zoom\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://galene.org>\n- Repository: <https://github.com/jech/galene>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Storj"
+description: "Decentralized object storage network where encrypted file pieces are spread across independent node operators, with an S3-compatible gateway."
+source_url: "https://storj.io"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "storage"
+icon_url: "https://icons.duckduckgo.com/ip3/storj.io.ico"
+markdown: "## Details\n\n- Alternative to: Amazon S3\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://storj.io>\n- Repository: <https://github.com/storj/storj>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,6 @@
+- url: "https://github.com/RunaCapital/awesome-oss-alternatives"
+  title: "Awesome open-source alternatives to SaaS (Runa Capital)"
+  license: "MIT"
+- url: "https://github.com"
+  title: "Each project's own GitHub repository (license, archived state, homepage and language read through the GitHub API and LICENSE files); project selection from own knowledge"
+  license: "n/a"

@@ -1,0 +1,10 @@
+name: "Nuclei"
+description: "Template-driven scanner that checks applications and infrastructure you own for known vulnerabilities and misconfigurations."
+source_url: "https://docs.projectdiscovery.io/tools/nuclei"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.projectdiscovery.io.ico"
+markdown: "## Details\n\n- Alternative to: Tenable Nessus\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.projectdiscovery.io/tools/nuclei>\n- Repository: <https://github.com/projectdiscovery/nuclei>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

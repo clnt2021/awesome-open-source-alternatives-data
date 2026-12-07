@@ -1,0 +1,11 @@
+name: "Spacebar"
+description: "Open chat server that reimplements the Discord API so existing clients and bots can connect."
+source_url: "https://spacebar.chat"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "chat"
+icon_url: "https://icons.duckduckgo.com/ip3/spacebar.chat.ico"
+markdown: "## Details\n\n- Alternative to: Discord\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://spacebar.chat>\n- Repository: <https://github.com/spacebarchat/server>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

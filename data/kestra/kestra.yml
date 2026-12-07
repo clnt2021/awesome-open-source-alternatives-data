@@ -1,0 +1,10 @@
+name: "Kestra"
+description: "Event-driven workflow orchestrator where pipelines are declared in YAML and run on a schedule or on triggers."
+source_url: "https://kestra.io/"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/kestra.io.ico"
+markdown: "## Details\n\n- Alternative to: Fivetran\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://kestra.io/>\n- Repository: <https://github.com/kestra-io/kestra>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Roundcube"
+description: "Browser-based IMAP email client with address book, folders and a plugin system."
+source_url: "https://roundcube.net"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "email"
+icon_url: "https://icons.duckduckgo.com/ip3/roundcube.net.ico"
+markdown: "## Details\n\n- Alternative to: Gmail\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://roundcube.net>\n- Repository: <https://github.com/roundcube/roundcubemail>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

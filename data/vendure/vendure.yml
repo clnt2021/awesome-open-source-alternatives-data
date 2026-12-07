@@ -1,0 +1,11 @@
+name: "Vendure"
+description: "Headless commerce framework in TypeScript with a GraphQL API, plugin system and admin interface."
+source_url: "https://www.vendure.io"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/www.vendure.io.ico"
+markdown: "## Details\n\n- Alternative to: Shopify, Ecwid\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.vendure.io>\n- Repository: <https://github.com/vendurehq/vendure>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

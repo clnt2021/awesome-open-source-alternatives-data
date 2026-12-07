@@ -1,0 +1,10 @@
+name: "Bigcapital"
+description: "Accounting and inventory software for small businesses with invoices, bills and financial reports."
+source_url: "https://bigcapital.app"
+category: "Finance & Accounting"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/bigcapital.app.ico"
+markdown: "## Details\n\n- Alternative to: QuickBooks, Xero\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bigcapital.app>\n- Repository: <https://github.com/bigcapitalhq/bigcapital>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

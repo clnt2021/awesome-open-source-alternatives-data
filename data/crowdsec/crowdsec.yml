@@ -1,0 +1,10 @@
+name: "CrowdSec"
+description: "Analyzes server logs to detect attacks, blocks offending addresses and shares reputation data across users."
+source_url: "https://docs.crowdsec.net"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.crowdsec.net.ico"
+markdown: "## Details\n\n- Alternative to: GreyNoise\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.crowdsec.net>\n- Repository: <https://github.com/crowdsecurity/crowdsec>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Medusa"
+description: "Modular commerce engine in Node.js that exposes products, carts and orders through APIs for custom storefronts."
+source_url: "https://medusajs.com"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/medusajs.com.ico"
+markdown: "## Details\n\n- Alternative to: Shopify, Ecwid\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://medusajs.com>\n- Repository: <https://github.com/medusajs/medusa>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

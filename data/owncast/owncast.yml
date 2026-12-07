@@ -1,0 +1,10 @@
+name: "Owncast"
+description: "Live video streaming server with a built-in web page and chat that you run yourself."
+source_url: "https://owncast.online"
+category: "Design & Media"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/owncast.online.ico"
+markdown: "## Details\n\n- Alternative to: Twitch\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://owncast.online>\n- Repository: <https://github.com/owncast/owncast>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

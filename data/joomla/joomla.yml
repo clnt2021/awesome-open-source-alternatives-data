@@ -1,0 +1,11 @@
+name: "Joomla"
+description: "PHP content management system with extensions, multilingual support and user access control."
+source_url: "https://www.joomla.org"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/www.joomla.org.ico"
+markdown: "## Details\n\n- Alternative to: Wix, Squarespace\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.joomla.org>\n- Repository: <https://github.com/joomla/joomla-cms>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

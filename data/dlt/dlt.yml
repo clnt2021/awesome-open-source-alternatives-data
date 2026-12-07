@@ -1,0 +1,10 @@
+name: "dlt"
+description: "Python library that loads data from APIs and files into warehouses with schema handling."
+source_url: "https://dlthub.com/"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/dlthub.com.ico"
+markdown: "## Details\n\n- Alternative to: Fivetran\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dlthub.com/>\n- Repository: <https://github.com/dlt-hub/dlt>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Frappe HR"
+description: "HR and payroll modules covering leave, attendance, expense claims and payroll, built on Frappe."
+source_url: "https://frappe.io/hr"
+category: "HR & Operations"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/frappe.io.ico"
+markdown: "## Details\n\n- Alternative to: BambooHR, Workday\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://frappe.io/hr>\n- Repository: <https://github.com/frappe/hrms>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

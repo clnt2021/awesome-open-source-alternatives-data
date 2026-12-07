@@ -1,0 +1,11 @@
+name: "Sylius"
+description: "Symfony-based e-commerce framework for custom storefronts, with a decoupled API and a flexible product model."
+source_url: "https://sylius.com"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/sylius.com.ico"
+markdown: "## Details\n\n- Alternative to: Shopify, Ecwid\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sylius.com>\n- Repository: <https://github.com/Sylius/Sylius>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

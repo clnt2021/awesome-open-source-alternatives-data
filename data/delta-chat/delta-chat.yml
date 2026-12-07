@@ -1,0 +1,11 @@
+name: "Delta Chat"
+description: "Messenger that sends encrypted chats over ordinary email servers, so no separate account system is needed."
+source_url: "https://delta.chat/"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "chat"
+icon_url: "https://icons.duckduckgo.com/ip3/delta.chat.ico"
+markdown: "## Details\n\n- Alternative to: WhatsApp\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://delta.chat/>\n- Repository: <https://github.com/chatmail/core>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

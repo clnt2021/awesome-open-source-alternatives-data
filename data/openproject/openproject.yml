@@ -1,0 +1,11 @@
+name: "OpenProject"
+description: "Project management software with Gantt charts, work packages, agile boards and time tracking."
+source_url: "https://www.openproject.org"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openproject.org.ico"
+markdown: "## Details\n\n- Alternative to: Asana, Jira\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.openproject.org>\n- Repository: <https://github.com/opf/openproject>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

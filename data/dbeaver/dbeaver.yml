@@ -1,0 +1,10 @@
+name: "DBeaver"
+description: "Universal database client with a SQL editor, data browser and support for many engines."
+source_url: "https://dbeaver.io"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/dbeaver.io.ico"
+markdown: "## Details\n\n- Alternative to: DataGrip, Toad\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dbeaver.io>\n- Repository: <https://github.com/dbeaver/dbeaver>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

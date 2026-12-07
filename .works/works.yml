@@ -1,0 +1,39 @@
+company_name: "Awesome Open Source Alternatives"
+content_table: true
+item_name: Item
+items_name: Items
+paging_mode: paging
+copyright_year: 2026
+name: "Awesome Open Source Alternatives"
+initial_prompt: "A curated directory of open-source projects that replace paid and proprietary software, each linked to the products it replaces, with license and repository. Categories: Productivity & Office, Communication & Chat, Project Management, Analytics, CRM & Sales, Design & Media, Developer Tools, Cloud & Infrastructure, Security & Auth, Finance & Accounting, CMS & Websites, AI & Machine Learning, Customer Support, Marketing & Email, HR & Operations, Data & Databases. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
+providers:
+  ai: openrouter
+  search: tavily
+  pipeline: agent-pipeline
+  contentExtractor: local-content-extractor
+website_repo: "ever-works/awesome-open-source-alternatives-website"
+company_website: "https://oss-alternatives.ever.works"
+settings:
+  categories_enabled: true
+  companies_enabled: true
+  tags_enabled: true
+  collections_enabled: true
+  surveys_enabled: true
+  import_enabled: false
+  export_enabled: false
+  import_max_rows: 500
+  homepage:
+    hero_enabled: true
+    hero_badge_text: "Open Source Alternatives"
+    hero_title: "Open-Source Replacements for"
+    hero_title_gradient: "Paid Software"
+    hero_description: "A curated directory of open-source projects that replace paid and proprietary software, each linked to the products it replaces, with license and repository."
+pagination:
+  type: standard
+  itemsPerPage: 12
+custom_menu:
+  header: []
+  footer: []
+version: 0.1.0
+activity_sync:
+  mode: pull

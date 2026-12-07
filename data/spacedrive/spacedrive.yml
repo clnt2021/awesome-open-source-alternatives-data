@@ -1,0 +1,11 @@
+name: "Spacedrive"
+description: "Cross-platform file manager that indexes files across devices and clouds into one virtual library."
+source_url: "https://spacedrive.com"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "storage"
+icon_url: "https://icons.duckduckgo.com/ip3/spacedrive.com.ico"
+markdown: "## Details\n\n- Alternative to: Dropbox, Google Drive\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://spacedrive.com>\n- Repository: <https://github.com/spacedriveapp/spacedrive>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

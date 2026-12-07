@@ -1,0 +1,11 @@
+name: "BookStack"
+description: "Wiki platform that organizes pages into books, chapters and shelves, with a WYSIWYG editor."
+source_url: "https://www.bookstackapp.com/"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bookstackapp.com.ico"
+markdown: "## Details\n\n- Alternative to: Confluence\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.bookstackapp.com/>\n- Repository: <https://github.com/BookStackApp/BookStack>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

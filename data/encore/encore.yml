@@ -1,0 +1,11 @@
+name: "Encore"
+description: "Backend framework for Go and TypeScript that derives infrastructure, API docs and tracing from annotated application code."
+source_url: "https://encore.dev"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "backend"
+icon_url: "https://icons.duckduckgo.com/ip3/encore.dev.ico"
+markdown: "## Details\n\n- Alternative to: Firebase\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://encore.dev>\n- Repository: <https://github.com/encoredev/encore>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

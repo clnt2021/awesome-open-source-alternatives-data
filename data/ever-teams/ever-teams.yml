@@ -1,0 +1,10 @@
+name: "Ever Teams"
+description: "Work and time tracking app for teams with tasks, timers and activity reports, built on Ever Gauzy."
+source_url: "https://ever.team"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/ever.team.ico"
+markdown: "## Details\n\n- Alternative to: Toggl, Hubstaff\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ever.team>\n- Repository: <https://github.com/ever-co/teams>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

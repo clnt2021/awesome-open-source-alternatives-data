@@ -1,0 +1,11 @@
+name: "UVdesk"
+description: "PHP helpdesk with ticket queues, agent groups, automation rules and a customer portal, built on Symfony."
+source_url: "https://www.uvdesk.com"
+category: "Customer Support"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "helpdesk"
+icon_url: "https://icons.duckduckgo.com/ip3/www.uvdesk.com.ico"
+markdown: "## Details\n\n- Alternative to: Zendesk\n- Language: CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.uvdesk.com>\n- Repository: <https://github.com/uvdesk/community-skeleton>\n\nLicense: OSL-3.0.\n"
+updated_at: "2026-12-07 17:27"

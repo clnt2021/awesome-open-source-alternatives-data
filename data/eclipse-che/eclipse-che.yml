@@ -1,0 +1,10 @@
+name: "Eclipse Che"
+description: "Kubernetes-native cloud development environment with a browser IDE and workspace definitions."
+source_url: "https://eclipse.dev/che/"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/eclipse.dev.ico"
+markdown: "## Details\n\n- Alternative to: GitHub Codespaces\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://eclipse.dev/che/>\n- Repository: <https://github.com/eclipse-che/che>\n\nLicense: EPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Tolgee"
+description: "Translation platform with in-context editing inside the running app, machine translation and developer SDKs."
+source_url: "https://tolgee.io"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/tolgee.io.ico"
+markdown: "## Details\n\n- Alternative to: Lokalise, Crowdin\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tolgee.io>\n- Repository: <https://github.com/tolgee/tolgee-platform>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Zammad"
+description: "Web-based ticketing system that pulls in email, chat, phone and social requests into one agent view."
+source_url: "https://zammad.org"
+category: "Customer Support"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "helpdesk"
+icon_url: "https://icons.duckduckgo.com/ip3/zammad.org.ico"
+markdown: "## Details\n\n- Alternative to: Zendesk\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://zammad.org>\n- Repository: <https://github.com/zammad/zammad>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

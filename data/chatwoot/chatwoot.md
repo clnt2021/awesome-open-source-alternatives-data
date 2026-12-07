@@ -1,0 +1,15 @@
+## Details
+
+- Alternative to: Intercom, Zendesk
+- Language: Ruby
+
+## Pricing
+
+Open Source.
+
+## Links
+
+- Website: <https://www.chatwoot.com/>
+- Repository: <https://github.com/chatwoot/chatwoot>
+
+License: MIT.

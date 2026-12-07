@@ -1,0 +1,11 @@
+name: "ToolJet"
+description: "Low-code platform for internal tools with a visual builder, many data connectors and workflows."
+source_url: "https://tooljet.com"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "internal-tools"
+icon_url: "https://icons.duckduckgo.com/ip3/tooljet.com.ico"
+markdown: "## Details\n\n- Alternative to: Retool\n- Language: HTML\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tooljet.com>\n- Repository: <https://github.com/ToolJet/ToolJet>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

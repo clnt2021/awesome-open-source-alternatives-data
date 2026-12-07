@@ -1,0 +1,11 @@
+name: "BigBlueButton"
+description: "Web conferencing system built for online learning with whiteboard, breakout rooms, polls and recordings."
+source_url: "https://bigbluebutton.org"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "video-meetings"
+icon_url: "https://icons.duckduckgo.com/ip3/bigbluebutton.org.ico"
+markdown: "## Details\n\n- Alternative to: Zoom, Webex\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bigbluebutton.org>\n- Repository: <https://github.com/bigbluebutton/bigbluebutton>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

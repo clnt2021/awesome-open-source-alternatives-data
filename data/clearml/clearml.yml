@@ -1,0 +1,12 @@
+name: "ClearML"
+description: "MLOps suite with experiment tracking, pipelines, data management and remote execution."
+source_url: "https://clear.ml/"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "mlops"
+icon_url: "https://icons.duckduckgo.com/ip3/clear.ml.ico"
+markdown: "## Details\n\n- Alternative to: Weights & Biases\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://clear.ml/>\n- Repository: <https://github.com/clearml/clearml>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

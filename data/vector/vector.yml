@@ -1,0 +1,10 @@
+name: "Vector"
+description: "Observability data pipeline that collects, transforms and routes logs and metrics, written in Rust."
+source_url: "https://vector.dev"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/vector.dev.ico"
+markdown: "## Details\n\n- Alternative to: Datadog, Splunk\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://vector.dev>\n- Repository: <https://github.com/vectordotdev/vector>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

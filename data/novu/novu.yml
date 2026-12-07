@@ -1,0 +1,10 @@
+name: "Novu"
+description: "Notification infrastructure with a single API for email, SMS, push and in-app messages, plus a templating dashboard."
+source_url: "https://novu.co/"
+category: "Communication & Chat"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/novu.co.ico"
+markdown: "## Details\n\n- Alternative to: Courier, MagicBell, Knock\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://novu.co/>\n- Repository: <https://github.com/novuhq/novu>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

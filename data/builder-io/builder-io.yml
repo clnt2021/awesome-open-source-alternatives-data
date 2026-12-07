@@ -1,0 +1,11 @@
+name: "Builder.io"
+description: "Collaborative development platform where engineers, designers, product managers and marketers work from one shared codebase, with AI agents taking part in building the software."
+source_url: "https://builder.io"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "headless-cms"
+icon_url: "https://icons.duckduckgo.com/ip3/builder.io.ico"
+markdown: "## Details\n\n- Alternative to: Contentful\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://builder.io>\n- Repository: <https://github.com/BuilderIO/builder>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

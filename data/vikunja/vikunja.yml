@@ -1,0 +1,10 @@
+name: "Vikunja"
+description: "To-do and task app with lists, kanban boards, Gantt and table views, sharing and reminders."
+source_url: "https://vikunja.io"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/vikunja.io.ico"
+markdown: "## Details\n\n- Alternative to: Todoist, Trello, Asana\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://vikunja.io>\n- Repository: <https://github.com/go-vikunja/vikunja>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

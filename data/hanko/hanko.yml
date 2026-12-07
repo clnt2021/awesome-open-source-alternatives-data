@@ -1,0 +1,11 @@
+name: "Hanko"
+description: "Authentication service built around passkeys, with passcode and password fallbacks and drop-in web components for login screens."
+source_url: "https://www.hanko.io"
+category: "Security & Auth"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "auth"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hanko.io.ico"
+markdown: "## Details\n\n- Alternative to: Okta, Auth0\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.hanko.io>\n- Repository: <https://github.com/teamhanko/hanko>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

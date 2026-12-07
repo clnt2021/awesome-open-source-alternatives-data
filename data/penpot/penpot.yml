@@ -1,0 +1,10 @@
+name: "Penpot"
+description: "Browser-based design and prototyping tool using SVG as its native format, with real-time collaboration and developer handoff."
+source_url: "https://penpot.app"
+category: "Design & Media"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/penpot.app.ico"
+markdown: "## Details\n\n- Alternative to: Figma\n- Language: Clojure\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://penpot.app>\n- Repository: <https://github.com/penpot/penpot>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

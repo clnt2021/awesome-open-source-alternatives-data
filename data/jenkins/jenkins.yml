@@ -1,0 +1,10 @@
+name: "Jenkins"
+description: "Automation server for building, testing and deploying software, extended by a large plugin catalog."
+source_url: "https://www.jenkins.io"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jenkins.io.ico"
+markdown: "## Details\n\n- Alternative to: CircleCI\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.jenkins.io>\n- Repository: <https://github.com/jenkinsci/jenkins>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

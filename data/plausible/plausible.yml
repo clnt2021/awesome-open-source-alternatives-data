@@ -1,0 +1,11 @@
+name: "Plausible"
+description: "Privacy-friendly web analytics with a single-page dashboard and no cookies."
+source_url: "https://plausible.io"
+category: "Analytics"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "web-analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/plausible.io.ico"
+markdown: "## Details\n\n- Alternative to: Google Analytics\n- Language: Elixir\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://plausible.io>\n- Repository: <https://github.com/plausible/analytics>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

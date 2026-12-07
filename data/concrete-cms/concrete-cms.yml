@@ -1,0 +1,11 @@
+name: "Concrete CMS"
+description: "PHP content management system with in-page editing, versioning and permissions aimed at editors without technical skills."
+source_url: "https://www.concretecms.org"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/www.concretecms.org.ico"
+markdown: "## Details\n\n- Alternative to: Contentful\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.concretecms.org>\n- Repository: <https://github.com/concretecms/concretecms>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

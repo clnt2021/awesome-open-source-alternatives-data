@@ -1,0 +1,11 @@
+name: "Parse Server"
+description: "Backend framework for Node.js that offers a database API, users, push and cloud code."
+source_url: "https://parseplatform.org"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "backend"
+icon_url: "https://icons.duckduckgo.com/ip3/parseplatform.org.ico"
+markdown: "## Details\n\n- Alternative to: Firebase\n- Language: JavaScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://parseplatform.org>\n- Repository: <https://github.com/parse-community/parse-server>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

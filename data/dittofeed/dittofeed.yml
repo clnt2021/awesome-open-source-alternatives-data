@@ -1,0 +1,10 @@
+name: "Dittofeed"
+description: "Customer engagement tool for lifecycle messaging by email, SMS and push, with journeys and segments. Its hosted cloud service has been shut down, so use now means running it yourself."
+source_url: "https://dittofeed.com/"
+category: "Marketing & Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/dittofeed.com.ico"
+markdown: "## Details\n\n- Alternative to: Customer.io, Braze\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dittofeed.com/>\n- Repository: <https://github.com/dittofeed/dittofeed>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

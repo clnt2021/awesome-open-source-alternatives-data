@@ -1,0 +1,11 @@
+name: "SeaweedFS"
+description: "Distributed storage system for blobs, files and objects with an S3-compatible API."
+source_url: "https://seaweedfs.com"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "storage"
+icon_url: "https://icons.duckduckgo.com/ip3/seaweedfs.com.ico"
+markdown: "## Details\n\n- Alternative to: Amazon S3\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://seaweedfs.com>\n- Repository: <https://github.com/seaweedfs/seaweedfs>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Listmonk"
+description: "Newsletter and mailing list manager that ships as a single binary and handles large subscriber lists."
+source_url: "https://listmonk.app"
+category: "Marketing & Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/listmonk.app.ico"
+markdown: "## Details\n\n- Alternative to: Mailchimp\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://listmonk.app>\n- Repository: <https://github.com/knadh/listmonk>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

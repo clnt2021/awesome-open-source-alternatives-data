@@ -1,0 +1,12 @@
+name: "Open WebUI"
+description: "Self-hosted chat interface for local and hosted language models, with RAG, tools and multi-user support."
+source_url: "https://openwebui.com"
+category: "AI & Machine Learning"
+tags:
+  - "source-available"
+  - "self-hosted"
+  - "ai-powered"
+  - "chat-interface"
+icon_url: "https://icons.duckduckgo.com/ip3/openwebui.com.ico"
+markdown: "## Details\n\n- Alternative to: ChatGPT\n- Language: Svelte\n\n## Links\n\n- Website: <https://openwebui.com>\n- Repository: <https://github.com/open-webui/open-webui>\n\nLicense: Open WebUI License.\n"
+updated_at: "2026-12-07 17:27"

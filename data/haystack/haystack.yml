@@ -1,0 +1,11 @@
+name: "Haystack"
+description: "Python framework for building search and question-answering pipelines that combine retrievers and language models."
+source_url: "https://haystack.deepset.ai"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/haystack.deepset.ai.ico"
+markdown: "## Details\n\n- Alternative to: AWS Kendra\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://haystack.deepset.ai>\n- Repository: <https://github.com/deepset-ai/haystack>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

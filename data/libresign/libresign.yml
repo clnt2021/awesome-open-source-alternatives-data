@@ -1,0 +1,11 @@
+name: "LibreSign"
+description: "Nextcloud app for signing PDF documents electronically with certificates and verifying their signatures."
+source_url: "https://libresign.coop"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "e-signature"
+icon_url: "https://icons.duckduckgo.com/ip3/libresign.coop.ico"
+markdown: "## Details\n\n- Alternative to: DocuSign\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://libresign.coop>\n- Repository: <https://github.com/LibreSign/libresign>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Seafile"
+description: "File sync and share platform with library-based organization, client-side encryption and desktop clients."
+source_url: "http://seafile.com/"
+category: "Productivity & Office"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "storage"
+icon_url: "https://icons.duckduckgo.com/ip3/seafile.com.ico"
+markdown: "## Details\n\n- Alternative to: Dropbox\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://seafile.com/>\n- Repository: <https://github.com/haiwen/seafile>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

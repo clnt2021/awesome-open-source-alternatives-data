@@ -1,0 +1,11 @@
+name: "WordPress"
+description: "PHP content management system for blogs and sites with a large library of themes and plugins."
+source_url: "https://wordpress.org"
+category: "CMS & Websites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/wordpress.org.ico"
+markdown: "## Details\n\n- Alternative to: Wix, Squarespace\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wordpress.org>\n- Repository: <https://github.com/WordPress/WordPress>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

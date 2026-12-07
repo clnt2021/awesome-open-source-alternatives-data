@@ -1,0 +1,11 @@
+name: "InfluxDB"
+description: "Time series database for metrics, events and sensor data, with a SQL-capable query engine."
+source_url: "https://influxdata.com"
+category: "Data & Databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "time-series"
+icon_url: "https://icons.duckduckgo.com/ip3/influxdata.com.ico"
+markdown: "## Details\n\n- Alternative to: Kdb+\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://influxdata.com>\n- Repository: <https://github.com/influxdata/influxdb>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

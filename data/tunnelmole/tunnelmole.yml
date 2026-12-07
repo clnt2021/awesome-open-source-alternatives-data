@@ -1,0 +1,10 @@
+name: "Tunnelmole"
+description: "Tunneling tool that exposes a local server to the internet through a public URL."
+source_url: "https://tunnelmole.com/"
+category: "Cloud & Infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/tunnelmole.com.ico"
+markdown: "## Details\n\n- Alternative to: ngrok\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tunnelmole.com/>\n- Repository: <https://github.com/robbie-cahill/tunnelmole-client>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

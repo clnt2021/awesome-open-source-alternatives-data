@@ -1,0 +1,10 @@
+name: "Hasura"
+description: "Data access engine that generates a GraphQL API over databases with permissions and event triggers, now also offering a natural-language data query product."
+source_url: "https://hasura.io"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/hasura.io.ico"
+markdown: "## Details\n\n- Alternative to: AWS AppSync\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://hasura.io>\n- Repository: <https://github.com/hasura/graphql-engine>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

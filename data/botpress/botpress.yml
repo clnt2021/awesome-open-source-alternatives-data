@@ -1,0 +1,10 @@
+name: "Botpress"
+description: "Platform for building conversational agents and chatbots with LLM support and channel integrations."
+source_url: "https://botpress.com"
+category: "Customer Support"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/botpress.com.ico"
+markdown: "## Details\n\n- Alternative to: Dialogflow, Intercom\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://botpress.com>\n- Repository: <https://github.com/botpress/botpress>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"
