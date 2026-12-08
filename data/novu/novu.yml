@@ -8,3 +8,13 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/novu.co.ico"
 markdown: "## Details\n\n- Alternative to: Courier, MagicBell, Knock\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://novu.co/>\n- Repository: <https://github.com/novuhq/novu>\n\nLicense: MIT.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Courier
+    url: https://www.courier.com/
+  - type: open_source_alternative_to
+    name: MagicBell
+    url: https://www.magicbell.com/
+  - type: open_source_alternative_to
+    name: Knock
+    url: https://knock.app/

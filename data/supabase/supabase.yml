@@ -9,3 +9,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/supabase.com.ico"
 markdown: "## Details\n\n- Alternative to: Firebase\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://supabase.com>\n- Repository: <https://github.com/supabase/supabase>\n\nLicense: Apache-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Firebase
+    url: https://firebase.google.com/

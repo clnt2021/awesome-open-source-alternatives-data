@@ -8,3 +8,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/typebot.com.ico"
 markdown: "## Details\n\n- Alternative to: Typeform, Landbot\n- Language: TypeScript\n\n## Links\n\n- Website: <https://typebot.com/>\n- Repository: <https://github.com/baptisteArno/typebot.io>\n\nLicense: FSL-1.1-Apache-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: alternative_to
+    name: Landbot
+    url: https://landbot.io/

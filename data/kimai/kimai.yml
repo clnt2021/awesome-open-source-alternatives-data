@@ -8,3 +8,10 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/www.kimai.org.ico"
 markdown: "## Details\n\n- Alternative to: Toggl, Harvest\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.kimai.org>\n- Repository: <https://github.com/kimai/kimai>\n\nLicense: AGPL-3.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Toggl
+    url: https://toggl.com/
+  - type: open_source_alternative_to
+    name: Harvest
+    url: https://www.getharvest.com/

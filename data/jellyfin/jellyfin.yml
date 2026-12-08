@@ -8,3 +8,10 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/jellyfin.org.ico"
 markdown: "## Details\n\n- Alternative to: Plex, Emby\n- Language: C#\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jellyfin.org>\n- Repository: <https://github.com/jellyfin/jellyfin>\n\nLicense: GPL-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Plex
+    url: https://www.plex.tv/
+  - type: open_source_alternative_to
+    name: Emby
+    url: https://emby.media/

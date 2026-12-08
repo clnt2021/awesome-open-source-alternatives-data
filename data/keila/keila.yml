@@ -8,3 +8,10 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/keila.io.ico"
 markdown: "## Details\n\n- Alternative to: Mailchimp, Sendinblue\n- Language: Elixir\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://keila.io>\n- Repository: <https://github.com/pentacent/keila>\n\nLicense: AGPL-3.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Mailchimp
+    url: https://mailchimp.com
+  - type: open_source_alternative_to
+    name: Brevo
+    url: https://www.brevo.com/

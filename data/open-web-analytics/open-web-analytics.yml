@@ -9,3 +9,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/www.openwebanalytics.com.ico"
 markdown: "## Details\n\n- Alternative to: Google Analytics\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://www.openwebanalytics.com>\n- Repository: <https://github.com/Open-Web-Analytics/Open-Web-Analytics>\n\nLicense: GPL-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Google Analytics
+    url: https://analytics.google.com

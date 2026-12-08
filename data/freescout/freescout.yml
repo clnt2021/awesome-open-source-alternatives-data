@@ -9,3 +9,10 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/freescout.net.ico"
 markdown: "## Details\n\n- Alternative to: Help Scout, Zendesk\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://freescout.net>\n- Repository: <https://github.com/freescout-help-desk/freescout>\n\nLicense: AGPL-3.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Help Scout
+    url: https://www.helpscout.com/
+  - type: open_source_alternative_to
+    name: Zendesk
+    url: https://www.zendesk.com/

@@ -8,3 +8,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/cortezaproject.org.ico"
 markdown: "## Details\n\n- Alternative to: Salesforce\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cortezaproject.org>\n- Repository: <https://github.com/cortezaproject/corteza>\n\nLicense: Apache-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Salesforce
+    url: https://www.salesforce.com/

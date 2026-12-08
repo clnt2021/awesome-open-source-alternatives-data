@@ -9,3 +9,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/nocodb.com.ico"
 markdown: "## Details\n\n- Alternative to: Airtable\n- Language: TypeScript\n\n## Links\n\n- Website: <https://nocodb.com>\n- Repository: <https://github.com/nocodb/nocodb>\n\nLicense: SUL-1.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: alternative_to
+    name: Airtable
+    url: https://www.airtable.com/
