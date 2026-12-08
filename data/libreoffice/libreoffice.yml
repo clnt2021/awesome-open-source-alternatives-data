@@ -8,3 +8,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/www.libreoffice.org.ico"
 markdown: "## Details\n\n- Alternative to: Microsoft Office\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.libreoffice.org/>\n- Repository: <https://github.com/LibreOffice/core>\n\nLicense: GPL-3.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Microsoft Office
+    url: https://www.microsoft.com/microsoft-365

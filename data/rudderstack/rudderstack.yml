@@ -9,3 +9,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/www.rudderstack.com.ico"
 markdown: "## Details\n\n- Alternative to: Segment\n- Language: Go\n\n## Links\n\n- Website: <https://www.rudderstack.com/>\n- Repository: <https://github.com/rudderlabs/rudder-server>\n\nLicense: Elastic-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: alternative_to
+    name: Segment
+    url: https://segment.com/

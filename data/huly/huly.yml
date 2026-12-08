@@ -9,3 +9,16 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/huly.io.ico"
 markdown: "## Details\n\n- Alternative to: Linear, Jira, Slack, Notion\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huly.io>\n- Repository: <https://github.com/hcengineering/platform>\n\nLicense: EPL-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Linear
+    url: https://linear.app/
+  - type: open_source_alternative_to
+    name: Jira
+    url: https://www.atlassian.com/software/jira
+  - type: open_source_alternative_to
+    name: Slack
+    url: https://slack.com/
+  - type: open_source_alternative_to
+    name: Notion
+    url: https://www.notion.com/

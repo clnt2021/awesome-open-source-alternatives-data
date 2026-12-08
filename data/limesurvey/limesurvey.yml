@@ -8,3 +8,10 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/www.limesurvey.org.ico"
 markdown: "## Details\n\n- Alternative to: SurveyMonkey, Qualtrics\n- Language: JavaScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.limesurvey.org>\n- Repository: <https://github.com/LimeSurvey/LimeSurvey>\n\nLicense: GPL-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: SurveyMonkey
+    url: https://www.surveymonkey.com/
+  - type: open_source_alternative_to
+    name: Qualtrics
+    url: https://www.qualtrics.com/

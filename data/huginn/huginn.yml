@@ -8,3 +8,10 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
 markdown: "## Details\n\n- Alternative to: IFTTT, Zapier\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/huginn/huginn>\n\nLicense: MIT.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: IFTTT
+    url: https://ifttt.com/
+  - type: open_source_alternative_to
+    name: Zapier
+    url: https://zapier.com/

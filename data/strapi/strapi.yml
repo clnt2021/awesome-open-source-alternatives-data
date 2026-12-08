@@ -9,3 +9,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/strapi.io.ico"
 markdown: "## Details\n\n- Alternative to: Contentful\n- Language: TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://strapi.io>\n- Repository: <https://github.com/strapi/strapi>\n\nLicense: MIT.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Contentful
+    url: https://www.contentful.com/

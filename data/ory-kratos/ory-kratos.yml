@@ -9,3 +9,10 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/www.ory.com.ico"
 markdown: "## Details\n\n- Alternative to: Okta, Auth0\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.ory.com/>\n- Repository: <https://github.com/ory/kratos>\n\nLicense: Apache-2.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: Okta
+    url: https://okta.com/
+  - type: open_source_alternative_to
+    name: Auth0
+    url: https://auth0.com/

@@ -9,3 +9,7 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/directus.com.ico"
 markdown: "## Details\n\n- Alternative to: Contentful\n- Language: TypeScript\n\n## Links\n\n- Website: <https://directus.com>\n- Repository: <https://github.com/directus/directus>\n\nLicense: MSCL-1.0-GPL.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: alternative_to
+    name: Contentful
+    url: https://www.contentful.com/

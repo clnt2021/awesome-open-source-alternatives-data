@@ -9,3 +9,10 @@ tags:
 icon_url: "https://icons.duckduckgo.com/ip3/tinode.co.ico"
 markdown: "## Details\n\n- Alternative to: WhatsApp, Telegram\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tinode.co/>\n- Repository: <https://github.com/tinode/chat>\n\nLicense: GPL-3.0.\n"
 updated_at: "2026-12-07 17:27"
+relations:
+  - type: open_source_alternative_to
+    name: WhatsApp
+    url: https://www.whatsapp.com/
+  - type: open_source_alternative_to
+    name: Telegram
+    url: https://www.telegram.org/
