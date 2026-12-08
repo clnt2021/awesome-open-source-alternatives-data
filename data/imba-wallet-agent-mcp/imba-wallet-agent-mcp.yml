@@ -1,0 +1,11 @@
+name: "IMBA Wallet Agent MCP"
+description: "MIT-licensed MCP servers, OpenAPI 3.0.3 integration, and Agent Skill enabling AI agents to pay for virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT crypto address screening using Ed25519 prepaid spend budgets with zero crypto-withdrawal endpoints."
+source_url: "https://github.com/IMBAwallet/agent-mcp"
+category: "Finance & Accounting"
+tags:
+  - "open-source"
+  - "mit"
+  - "mcp"
+  - "ai-agents"
+  - "fintech"
+icon_url: "https://imbawallet.com/assets/imba_wallet_logo.png"
